@@ -14,6 +14,7 @@ Recorded December 6, 2026.
 - Separate saved-artifact audits: 214 checks on the main run and 87 on the outcome-only sensitivity passed. These include the exact decomposition and RMSE uncertainty arithmetic. They are consistency checks, not independent human statistical review.
 - A fresh official BLS archive was downloaded and verified again. Its extracted data matched the experiment input SHA-256: `c18d70eb91ed95d4f6afebfc3c2d4c7b18302eac1ff0e5aab0436bd5979fa26a`.
 - Package built and installed into a separate virtual environment; command-line entry point checked outside the source directory.
+- After publication, GitHub Actions ran the automated suite successfully: [60 tests passed on Python 3.12](https://github.com/alaindika/survey-weighting-simulation/actions/runs/47717180493). That hosted run did not rerun the full ATUS experiment or download the input data.
 
 ## Scope of checks
 
@@ -23,5 +24,5 @@ Full numerical results are in `reports/summary.csv`. Every attempt is in `report
 
 ## Not claimed
 
-The suite is not a statistical proof of real-world population validity. A local test pass is not a hosted GitHub Actions run. The included workflow must run after publication before claiming hosted CI success. No independent human statistical review, production performance, original ATUS variance estimation, imputation validation or Numeris endorsement is claimed.
+The suite is not a statistical proof of real-world population validity. The recorded hosted CI pass covers the automated suite, not a new execution of the full ATUS experiment. No independent human statistical review, production performance, original ATUS variance estimation, imputation validation or Numeris endorsement is claimed.
 

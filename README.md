@@ -1,5 +1,9 @@
 # Survey Weighting Simulation
 
+[![Tests](https://github.com/alaindika/survey-weighting-simulation/actions/workflows/tests.yml/badge.svg)](https://github.com/alaindika/survey-weighting-simulation/actions/workflows/tests.yml)
+
+**Start here:** [Two-page results brief](reports/Survey_Weighting_Results_Brief.pdf) | [Full results](reports/RESULTS.md) | [Methods](docs/METHODOLOGY.md)
+
 **When demographic weighting can help media-use estimates, and when it can make them worse.**
 
 An independent statistical project by Alain Dika using public **American Time Use Survey (ATUS) 2024** data. It compares post-stratification and raking under controlled additional nonresponse. It is relevant to survey estimation and audience research, without claiming Canadian audience-measurement experience or reproducing any employer's methods.
@@ -113,11 +117,13 @@ The local suite has **60 passing tests**, including independently specified fixt
 
 RMSE Monte Carlo standard errors use a first-order delta approximation. [Paired RMSE contrasts](reports/paired_rmse_contrasts.csv) account for covariance between methods on the same response samples. For the uniform control, the raked-minus-original RMSE difference is **-0.1225 minutes**, with paired MCSE **0.0280 minutes**. This quantifies simulation precision, not original survey uncertainty.
 
-GitHub Actions configuration is included. A hosted CI pass is not claimed until the workflow has actually run after publication.
+GitHub Actions ran successfully after publication: [60 tests passed on Python 3.12](https://github.com/alaindika/survey-weighting-simulation/actions/runs/47717180493). This hosted run checks the automated test suite; it does not rerun the full ATUS experiment or download the source data.
 
 See [VALIDATION.md](VALIDATION.md) for the recorded validation scope and [reports/run_manifest.json](reports/run_manifest.json) for input, configuration and source hashes.
 
 ## Results and deliverables
+
+- [Two-page results brief (PDF)](reports/Survey_Weighting_Results_Brief.pdf)
 
 - [Results and Monte Carlo standard errors](reports/RESULTS.md)
 - [Methodology and assumptions](docs/METHODOLOGY.md)
