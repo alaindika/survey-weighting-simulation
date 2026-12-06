@@ -1,0 +1,18 @@
+{
+  "seed": 20261206,
+  "repetitions": 1000,
+  "scenarios": ["uniform", "demographic", "outcome_dependent"],
+  "raking_tolerance": 1e-8,
+  "raking_max_iterations": 1000,
+  "response": {
+    "uniform_probability": 0.5,
+    "intercept": -0.2,
+    "age_effects": [-0.8, -0.3, 0.3, 0.8],
+    "sex2_effect": 0.2,
+    "weekend_effect": 0.35,
+    "outcome_minutes_effect": -0.006,
+    "probability_floor": 0.1,
+    "probability_ceiling": 0.9
+  }
+}
+

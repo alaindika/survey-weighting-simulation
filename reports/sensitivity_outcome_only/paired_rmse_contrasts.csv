@@ -1,0 +1,5 @@
+scenario,outcome,method,reference,attempted_pairs,successful_pairs,failed_pairs,rmse_difference,paired_mcse
+outcome_only,any_viewing,post_stratified,original_weight,1000,1000,0,-0.0128709839708,8.00740903517e-05
+outcome_only,any_viewing,raked,original_weight,1000,1000,0,-0.0129505925214,7.44135048646e-05
+outcome_only,tv_movie_minutes,post_stratified,original_weight,1000,1000,0,-6.30162512293,0.0290665256961
+outcome_only,tv_movie_minutes,raked,original_weight,1000,1000,0,-6.2222845831,0.028760230875

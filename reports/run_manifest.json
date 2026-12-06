@@ -1,0 +1,56 @@
+{
+  "project_version": "1.1.0",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "configuration_sha256": "dc057455086c13fa20cadfd052ecff67be6797a4b305d8c8af36ace1e2124232",
+  "source_sha256": {
+    "__init__.py": "e384f84ebd132ffae91ad302c388dbd36d41b4f9a1b10448fb152c4c7a0435ce",
+    "__main__.py": "b184d874edd6bfdc424df3842df46bf3cda82ff5b19c8a5d63886b229d2b3b21",
+    "data.py": "bca54876e5a5600d2f19ae5686cbed9a40cac01b62661a3dbf884641cac47259",
+    "diagnostics.py": "c2c6c14c251196a62ca93ea5f2f4d9abac225258445e45b42c1d7f9472dc4b39",
+    "experiment.py": "69e28b93bf4f65797aaed726042eb7b84744d3c48477f13174d5ac8af3c5e7dd",
+    "report.py": "c8478c0f06bd4d665bfbd2d88f80b635dc319fe4fcc7d451e7176707a47cfac9",
+    "simulation.py": "9ccb1e10939c7b34b80954fd3e43fcfd8a631328dfd42a7337976fc569c7ceef",
+    "weighting.py": "6cf666517a6d5aaebb00a8ca75b1961817b5218ad79a6af2cb69488896219c26"
+  },
+  "input_sha256": "c18d70eb91ed95d4f6afebfc3c2d4c7b18302eac1ff0e5aab0436bd5979fa26a",
+  "audit": {
+    "raw_rows": 7669,
+    "age_missing_or_invalid": 0,
+    "under_18": 160,
+    "sex_missing_or_invalid": 0,
+    "diary_day_missing_or_invalid": 0,
+    "weight_missing_or_invalid": 0,
+    "tv_minutes_missing_or_invalid": 0,
+    "eligible_adult_rows": 7509,
+    "zero_viewing_rows_retained": 1697
+  },
+  "benchmark": {
+    "tv_movie_minutes": 158.72842156555186,
+    "any_viewing": 0.7330089574827078
+  },
+  "response_probabilities": {
+    "uniform": {
+      "min": 0.5,
+      "max": 0.5,
+      "mean": 0.5,
+      "expected_respondents": 3754.5
+    },
+    "demographic": {
+      "min": 0.2689414213699951,
+      "max": 0.759510916949111,
+      "mean": 0.5412332181910652,
+      "expected_respondents": 4064.1202353967083
+    },
+    "outcome_dependent": {
+      "min": 0.1,
+      "max": 0.759510916949111,
+      "mean": 0.33346342739433577,
+      "expected_respondents": 2503.9768763040674
+    }
+  },
+  "eligible_records": 7509,
+  "rows_in_results": 30000,
+  "interpretation": "Conditional on a fixed weighted ATUS benchmark; no national design-based inference."
+}

@@ -1,0 +1,1 @@
+scenario,replicate,method,outcome,response_n,status,failure_reason,benchmark,estimate,error,kish_effective_n,kish_unequal_weight_approximation,weight_cv,max_to_min_weight,max_normalized_weight,adjustment_factor_cv,raking_iterations,marginal_error,joint_error

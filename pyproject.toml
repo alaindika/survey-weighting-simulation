@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "survey-weighting-simulation"
+version = "1.1.0"
+description = "A reproducible ATUS benchmark study of nonresponse, post-stratification and raking"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = ["numpy>=2.0,<3", "pandas>=2.2,<3", "matplotlib>=3.9,<4"]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<9"]
+pdf = ["reportlab>=4.4,<5"]
+
+[project.scripts]
+survey-weighting = "survey_weighting.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-ra"
+
